@@ -8,10 +8,10 @@
 <h1>Túnel ESPEJO v2</h1>
 <form id="formulario"><label for="palabra">Palabra clave</label><input id="palabra" type="password" autocomplete="current-password" autofocus><button type="submit">Entrar</button></form>
 <p id="mensaje" role="alert"></p>
-<p><small>Guarda esta página: es la que no cambia. Dirección actualizada el 2026-12-09T10:38:33.221Z (UTC).</small></p>
+<p><small>Guarda esta página: es la que no cambia. Dirección actualizada el 2026-12-09T16:47:20.401Z (UTC).</small></p>
 <script>
 (function(){
-var C={"sal":"BCH67YuJy55zlrofp8rJdg==","iv":"Z9QtyhXuSRKougDB","datos":"Cnt3UWeV90cjCtkN9bigYFmg0sAoXj2G+A0cUeMEHoQj3/hYQmS285mIuAoSGl0OC25GMYx8JHyxwkda7MkRAM4="};
+var C={"sal":"FRsGNADNblKmyR/9cf77lQ==","iv":"SkULwtP8Wg2Dphn1","datos":"CAX1kbHRMsTIsT55iUPYP0RUxOeImSVwBvVbH6HIrp9GKiaAkGVUh7eRADP5/GYP5136d/O0obSx0kbuqpLwmnHs/XoUtX3J2wRbpdL9UoVv"};
 var fresco=Promise.race([fetch(location.pathname,{cache:"no-store"}).then(function(r){return r.ok?r.text():"";}).then(function(t){var x=/var C=(\{[^}]*\});/.exec(t);if(x){var n=JSON.parse(x[1]);if(n.sal&&n.iv&&n.datos)C=n;}}).catch(function(){}),new Promise(function(r){setTimeout(r,2500);})]);
 var m=document.getElementById("mensaje");
 function b(s){var t=atob(s),a=new Uint8Array(t.length);for(var i=0;i<t.length;i++)a[i]=t.charCodeAt(i);return a;}
